@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}SmartMail · Email Assistant{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+<body>
+
+    <header class="topbar">
+        <a class="brand" href="{{ url_for('home') }}">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="6" width="18" height="13" rx="2.5"/>
+                    <path d="M3.5 7.5L12 13l8.5-5.5"/>
+                    <path d="M19.5 2.5v3M18 4h3"/>
+                </svg>
+            </span>
+            <span class="brand-name">Smart<span>Mail</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a class="nav-btn {{ 'active' if request.endpoint == 'home' else '' }}" href="{{ url_for('home') }}">Home</a>
+            <a class="nav-btn {{ 'active' if request.endpoint == 'about' else '' }}" href="{{ url_for('about') }}">About us</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand" href="{{ url_for('home') }}">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="6" width="18" height="13" rx="2.5"/>
+                        <path d="M3.5 7.5L12 13l8.5-5.5"/>
+                    </svg>
+                </span>
+                <span class="brand-name">Smart<span>Mail</span></span>
+            </a>
+            <p class="footer-contact">
+                Contact for queries:
+                <a href="mailto:anshika20092005@gmail.com">anshika20092005@gmail.com</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

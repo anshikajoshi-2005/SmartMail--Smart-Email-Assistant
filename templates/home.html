@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <span class="badge"><span class="dot"></span>AI powered customer support</span>
+    <h1>Customer emails, <span class="accent">handled</span> by an agent.</h1>
+    <p class="lead">
+        Upload an email and the agent classifies it, opens a ticket, checks the customer's earlier
+        tickets, and writes the reply.
+    </p>
+
+    <div class="hero-actions">
+        <a class="btn-play" href="{{ url_for('assistant') }}">
+            <span class="play-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+            </span>
+            Try the assistant
+        </a>
+    </div>
+</section>
+
+<section class="how">
+    <h2 class="section-title">What happens to each email</h2>
+    <div class="how-row">
+        <div class="how-item">
+            <span class="num">01</span>
+            <h3>Classify</h3>
+            <p>The email gets a priority and a type.</p>
+        </div>
+        <div class="how-item">
+            <span class="num">02</span>
+            <h3>Ticket</h3>
+            <p>Issues are saved with a ticket ID.</p>
+        </div>
+        <div class="how-item">
+            <span class="num">03</span>
+            <h3>Search</h3>
+            <p>Earlier tickets from the same customer are checked.</p>
+        </div>
+        <div class="how-item">
+            <span class="num">04</span>
+            <h3>Reply</h3>
+            <p>The agent writes the reply, and you can see each step it took.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

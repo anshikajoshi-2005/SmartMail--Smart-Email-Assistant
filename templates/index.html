@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Email Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>Smart Email Assistant</h1>
+            <p>AI Powered Customer Support Email Automation</p>
+        </div>
+
+        <div class="main-card">
+
+            <div class="left-panel">
+                <h2>Customer Email</h2>
+
+                <input
+                    type="file"
+                    id="emailFile"
+                    accept=".eml"
+                >
+
+                <br><br>
+
+                <textarea
+                    id="emailInput"
+                    placeholder="Paste customer email here..."
+                ></textarea>
+
+                <div class="button-group">
+                    <button id="generateBtn">
+                        Generate Reply
+                    </button>
+
+                    <button id="clearBtn">
+                        Clear
+                    </button>
+                </div>
+            </div>
+
+            <div class="right-panel">
+
+                <h2>Generated Response</h2>
+
+                <div class="result-card">
+
+                    <div class="result-row">
+                        <span class="label">Priority</span>
+                        <span id="priority">-</span>
+                    </div>
+
+                    <div class="result-row">
+                        <span class="label">Ticket ID</span>
+                        <span id="ticket">-</span>
+                    </div>
+
+                </div>
+
+                <div class="reply-section">
+                    <h3>Email Reply</h3>
+
+                    <pre id="replyText">Waiting for input...</pre>
+                </div>
+
+                <div class="reply-section">
+                    <h3>Agent trace</h3>
+                    <pre id="trace">-</pre>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

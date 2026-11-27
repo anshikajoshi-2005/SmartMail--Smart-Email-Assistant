@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #efeafd, #cfc0f7);
+    color: #1d1738;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #4a4270;
+}
+
+.main-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.left-panel,
+.right-panel {
+    background: white;
+    color: black;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(60, 40, 120, 0.15);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    height: 450px;
+    resize: none;
+    padding: 15px;
+    font-size: 15px;
+    border: 1px solid #d8cff5;
+    border-radius: 10px;
+}
+
+.button-group {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#generateBtn {
+    background: #b9a6f5;
+    color: #2a1f57;
+}
+
+#generateBtn:hover {
+    background: #a68fee;
+}
+
+#clearBtn {
+    background: #e5e7eb;
+}
+
+.result-card {
+    margin-top: 15px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding: 12px;
+    background: #f5f2fe;
+    border-radius: 8px;
+}
+
+.label {
+    font-weight: 600;
+}
+
+.reply-section {
+    margin-top: 20px;
+}
+
+.reply-section h3 {
+    margin-bottom: 10px;
+}
+
+pre {
+    background: #f5f2fe;
+    padding: 15px;
+    border-radius: 10px;
+    white-space: pre-wrap;
+    min-height: 350px;
+    overflow: auto;
+}
+
+#trace {
+    min-height: 0;
+    max-height: 150px;
+    font-size: 13px;
+}

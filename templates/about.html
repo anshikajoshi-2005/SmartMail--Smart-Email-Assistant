@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}About us · SmartMail{% endblock %}
+
+{% block content %}
+<section class="about-head">
+    <h1>About <span class="accent">us</span></h1>
+    <p>We turn a support inbox into decisions an agent makes and shows you, one email at a time.</p>
+</section>
+
+<article class="about-card">
+    <div class="card-head">
+        <span class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        </span>
+        <h2>What we do</h2>
+    </div>
+    <ul class="checklist">
+        <li>Classify each email by priority and type using an LLM.</li>
+        <li>Open a ticket for every issue and store it in a database.</li>
+        <li>Search the customer's earlier tickets before writing the reply.</li>
+        <li>Show each step the agent took in a trace panel.</li>
+    </ul>
+</article>
+
+<article class="about-card">
+    <div class="card-head">
+        <span class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.6 1 1.4 1 2.5h6c0-1.1.3-1.9 1-2.5A6 6 0 0 0 12 3z"/></svg>
+        </span>
+        <h2>Why we built it</h2>
+    </div>
+    <ul class="checklist">
+        <li>Support inboxes are more about triage than writing.</li>
+        <li>Different people judge urgency differently, so customers get uneven replies.</li>
+        <li>A single prompt can label an email, but it can't check the customer's history.</li>
+        <li>An agent with tools can look things up before it replies.</li>
+        <li>Every run keeps a trace, so each decision can be checked.</li>
+    </ul>
+</article>
+{% endblock %}
